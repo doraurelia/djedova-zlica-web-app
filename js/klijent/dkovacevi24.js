@@ -1,17 +1,30 @@
+"use strict";
 window.addEventListener("load", () => {
     function postaviAktivnuPoveznicu() {
-        let trenutnaStranica = window.location.pathname.split("/").pop();
+        let trenutnaPutanja = window.location.pathname;
         const navigacija = document.getElementById("navigacija");
         const poveznice = navigacija.getElementsByTagName("a");
 
         for (let poveznica of poveznice) {
-            if (poveznica.getAttribute("href").endsWith(trenutnaStranica)) {
-                poveznica.classList.add("aktivna");
-            } else {
-                poveznica.classList.remove("aktivna");
+            let hrefVrijednost = poveznica.getAttribute("href");
+            if (trenutnaPutanja === "/") {
+                if (hrefVrijednost === "/") {
+                    poveznica.classList.add("aktivna");
+                } else {
+                    poveznica.classList.remove("aktivna");
+                }
+            }
+            else {
+                if (hrefVrijednost.endsWith(trenutnaPutanja)) {
+                    poveznica.classList.add("aktivna");
+                } else {
+                    poveznica.classList.remove("aktivna");
+                }
             }
         }
     }
+    postaviAktivnuPoveznicu();
+
     postaviAktivnuPoveznicu();
 
     function postaviHamburger() {
@@ -24,9 +37,9 @@ window.addEventListener("load", () => {
     }
     postaviHamburger();
 
-    const inputPretrazivanje = document.getElementById("pretrazivanje");
-    const elTablica = document.getElementsByClassName("tablica")[0];
-    const elTabBody = elTablica.getElementsByTagName("tbody")[0];
+    const inputPretrazivanje = document.getElementById("pretrazivanje") ? document.getElementById("pretrazivanje") : null;
+    const elTablica = document.getElementsByClassName("tablica")[0] ?  document.getElementsByClassName("tablica")[0] : null;
+    const elTabBody = elTablica !== null ?  elTablica.getElementsByTagName("tbody")[0] : null;
     let trenutniStupac = -1;
     let smjer = "uzlazno";
 
@@ -101,48 +114,52 @@ window.addEventListener("load", () => {
         }
     }
 
-    inputPretrazivanje.addEventListener("input", primijeniPretrazivanje);
-    const zaglavljaSort = document.getElementsByClassName("moguceSortirati");
+    if(inputPretrazivanje !== null) inputPretrazivanje.addEventListener("input", primijeniPretrazivanje);
+    const zaglavljaSort = document.getElementsByClassName("moguceSortirati") ?  document.getElementsByClassName("moguceSortirati") : null;
 
-    for (let zaglavlje of zaglavljaSort) {
-        zaglavlje.addEventListener("click", () => {
-            const stupac = parseInt(zaglavlje.getAttribute("data-column"));
+    if(zaglavljaSort !== null){
+        for (let zaglavlje of zaglavljaSort) {
+            zaglavlje.addEventListener("click", () => {
+                const stupac = parseInt(zaglavlje.getAttribute("data-column"));
 
-            if (trenutniStupac === stupac) {
-                smjer = (smjer === "uzlazno") ? "silazno" : "uzlazno";
-            } else {
-                trenutniStupac = stupac;
-                smjer = "uzlazno";
-            }
+                if (trenutniStupac === stupac) {
+                    smjer = (smjer === "uzlazno") ? "silazno" : "uzlazno";
+                } else {
+                    trenutniStupac = stupac;
+                    smjer = "uzlazno";
+                }
 
-            for (let z of zaglavljaSort) {
-                z.classList.remove("uzlazno", "silazno");
-            }
-            zaglavlje.classList.add(smjer);
-            primijeniSortiranje();
-        });
+                for (let z of zaglavljaSort) {
+                    z.classList.remove("uzlazno", "silazno");
+                }
+                zaglavlje.classList.add(smjer);
+                primijeniSortiranje();
+            });
+        }
     }
 
     const sortManjiEkran = document.getElementById("sortManjiEkran");
-    sortManjiEkran.addEventListener("change", () => {
-        const vrijednost = sortManjiEkran.value;
+    if(sortManjiEkran !== null) {
+        sortManjiEkran.addEventListener("change", () => {
+            const vrijednost = sortManjiEkran.value;
 
-        if (vrijednost === "") {
-            trenutniStupac = -1;
-        } else {
-            const dijelovi = vrijednost.split("-");
-            trenutniStupac = parseInt(dijelovi[0]);
-            smjer = dijelovi[1];
-        }
-
-        const zaglavljaSort = document.getElementsByClassName("moguceSortirati");
-        for (let z of zaglavljaSort) {
-            z.classList.remove("uzlazno", "silazno");
-            if (parseInt(z.getAttribute("data-column")) === trenutniStupac) {
-                z.classList.add(smjer);
+            if (vrijednost === "") {
+                trenutniStupac = -1;
+            } else {
+                const dijelovi = vrijednost.split("-");
+                trenutniStupac = parseInt(dijelovi[0]);
+                smjer = dijelovi[1];
             }
-        }
 
-        primijeniSortiranje();
-    })
+            const zaglavljaSort = document.getElementsByClassName("moguceSortirati");
+            for (let z of zaglavljaSort) {
+                z.classList.remove("uzlazno", "silazno");
+                if (parseInt(z.getAttribute("data-column")) === trenutniStupac) {
+                    z.classList.add(smjer);
+                }
+            }
+
+            primijeniSortiranje();
+        })
+    }
 })

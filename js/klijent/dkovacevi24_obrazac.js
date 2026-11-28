@@ -1,3 +1,5 @@
+"use strict";
+
 window.addEventListener("load", () => {
     const elIme = document.getElementById("ime");
     const elEmail = document.getElementById("email");
@@ -12,10 +14,10 @@ window.addEventListener("load", () => {
     const elObrazac = document.getElementById("obrazac");
 
     function provjeraIme() {
-        const reIme = RegExp(/^[A-Za-zČčĆćŠšŽžĐđ]{2,}( [A-Za-zČčĆćŠšŽžĐđ]{2,})+$/);
+        const reIme = RegExp(/^[A-ZČĆŠŽĐ][A-Za-zČčĆćŠšŽžĐđ]+( [A-ZČĆŠŽĐ][A-Za-zČčĆćŠšŽžĐđ]+)+$/);
         const imeGreska = document.getElementById("ime-greska");
         if (!reIme.test(elIme.value)) {
-            imeGreska.innerHTML = "Ime i prezime mora saržavati barem dvije riječi, bez brojeva i specijalnih znakova! Naprimjer: Frano Šimić"
+            imeGreska.innerHTML = "Ime i prezime mora saržavati barem dvije riječi s velikim početnim slovom, bez brojeva i specijalnih znakova! Naprimjer: Frano Šimić"
         }
         else {
             imeGreska.innerHTML = "";
@@ -55,9 +57,27 @@ window.addEventListener("load", () => {
         }
     }
 
+    
+    const greskaDostava = document.getElementById("greska-dostava");
+
+    function provjeraDostava(){
+        if(elDostava.value === "nije odabrano"){
+            greskaDostava.innerHTML = "Obvezno odaberite način preuzimanja!";
+        }
+        else{
+            greskaDostava.innerHTML = "";
+        }
+    }
+
 
     function provjeraDostavaDatum() {
         let odabranaDostava = elDostava.value;
+        if(elDostava.value !== "nije odabrano"){
+            greskaDostava.innerHTML = "";
+        }
+        else{
+            greskaDostava.innerHTML = "Obvezno odaberite način preuzimanja!";
+        }
         const greskaDatum = document.getElementById("greska-datum");
         if (odabranaDostava === "osobno" && elDatum.value === "") {
             greskaDatum.innerHTML = "Za osobno preuzimanje obvezno odaberite datum preuzimanja!";
@@ -139,6 +159,7 @@ window.addEventListener("load", () => {
         provjeraPakiranjeOkusi();
         provjeraTortaOstalo();
         provjeraSuglasnost();
+        provjeraDostava();
         const sveGreske = document.getElementsByClassName("greska");
         let imaGresaka = false;
         for (let g of sveGreske) {
