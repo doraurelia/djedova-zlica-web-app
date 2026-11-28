@@ -159,6 +159,16 @@ article {
     animation: pojaviSe 2s ease-in-out;
 }
 
+.ljubicastaPoveznica {
+    /*odnosi se samo na poveznicu za uvjete narudžbe*/
+    color: rgb(241, 55, 117);
+}
+
+.ljubicastaPoveznica:visited {
+    color: rgb(229, 0, 228);
+}
+
+
 /*za animaciju galerije:*/
 @keyframes pojaviSe {
     from {

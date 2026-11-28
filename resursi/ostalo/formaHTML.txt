@@ -1,0 +1,16 @@
+<form method="GET" action="/pregled">
+        <fieldset style="color:rgb(255, 7, 90); border-color:rgb(255, 7, 90); margin-top:4vh; margin-left:4vw; margin-right:4vw;">
+            <label for = "pojam">Pojam za pretraživanje: </label>
+            <input type="text" id=pojam name="pojam" placeholder="npr. sladoled">
+
+            <label for="kategorija">Kategorija: </label>
+            <select id="kategorija" name="kategorija">
+                <option value="sve" selected>Sve</option>
+                <option value="Upiti">Upiti</option>
+                <option value="Pohvale">Pohvale</option>
+                <option value="Prijedlozi">Prijedlozi</option>
+            </select>
+
+            <button type="submit" style="background-color:rgb(255, 112, 159); border:none">Primjeni</button>
+        </fieldset>
+        </form>

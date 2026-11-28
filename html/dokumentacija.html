@@ -12,34 +12,38 @@
             rel="stylesheet"
             integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
             crossorigin="anonymous">
-        <link rel="stylesheet" href="../css/dkovacevi24.css">
-        <script src="../js/klijent/dkovacevi24.js"></script>
+        <link rel="stylesheet" type="text/css" href="/dizajn/dkovacevi24.css">
+        <script src="/JSklijent/dkovacevi24.js"></script>
     </head>
 
     <body>
         <header>
             <button id="hamburger">
-                <img class="ikona" src="../resursi/slike/ikona.png" alt="ikona">
+                <img class="ikona" src="/resursi/slike/ikona.png" alt="ikona">
             </button>
             <nav id="navigacija" class="nav">
-                <a href="./index.html">Početna stranica</a>
-                <a href="./onama.html">O nama</a>
-                <a href="./okusi.html">Okusi sladoleda</a>
-                <a href="./nutri.html">Nutritivne vrijednosti i alergeni</a>
-                <a href="./narudzba.html">Narudžba</a>
-                <a href="./preporuke.html">Preporuke</a>
-                <a href="./dokumentacija.html">Dokumentacija</a>
+                <a href="/">Početna stranica</a>
+                <a href="/onama">O nama</a>
+                <a href="/okusi">Okusi sladoleda</a>
+                <a href="/nutri">Nutritivne vrijednosti i alergeni</a>
+                <a href="/obrValidacija">Narudžba</a>
+                <a href="/preporuke">Preporuke</a>
+                <a href="/pregled">Pohvale, prijedlozi, upiti</a>
+                <a href="/api/zapisi">REST</a>
+                <a href="/dokumentacija">Dokumentacija</a>
+
             </nav>
         </header>
 
         <main class="container mt-4">
+            <h1>Dokumentacija</h1>
             <section class="card mb-4">
                 <div class="card-body">
                     <h2 class="card-title">O autorici</h2>
 
                     <div class="row gx-0 align-items-center">
                         <div class="col-md-3 text-center">
-                            <img src="../resursi/slike/autorica.jpg"
+                            <img src="/resursi/slike/autorica.jpg"
                                 alt="Fotografija autorice"
                                 class="rounded-circle img-fluid"
                                 style="width:250px; height:250px; object-fit:cover;">
@@ -72,46 +76,82 @@
                     <h2 class="card-title">Stranice web aplikacije</h2>
                     <ul class="list-group">
                         <li class="list-group-item">
-                            <a href="./index.html"
+                            <a href="/"
                                 class="text-decoration-none text-danger">
-                                1. Početna stranica (index.html)
+                                1. Početna stranica (/)
                             </a>
                         </li>
                         <li class="list-group-item">
-                            <a href="./onama.html"
+                            <a href="/onama"
                                 class="text-decoration-none text-danger">
-                                2. O nama (onama.html)
+                                2. O nama (/onama)
                             </a>
                         </li>
                         <li class="list-group-item">
-                            <a href="./okusi.html"
+                            <a href="/okusi"
                                 class="text-decoration-none text-danger">
-                                3. Okusi sladoleda (okusi.html)
+                                3. Okusi sladoleda (/okusi)
                             </a>
                         </li>
                         <li class="list-group-item">
-                            <a href="./nutri.html"
+                            <a href="/nutri"
                                 class="text-decoration-none text-danger">
                                 4. Nutritivne vrijednosti i alergeni
-                                (nutri.html)
+                                (/nutri)
                             </a>
                         </li>
                         <li class="list-group-item">
-                            <a href="./narudzba.html"
+                            <a href="/obrValidacija"
                                 class="text-decoration-none text-danger">
-                                5. Narudžba (narudzba.html)
+                                5. Narudžba (/obrValidacija)
                             </a>
                         </li>
                         <li class="list-group-item">
-                            <a href="./preporuke.html"
+                            <a href="/preporuke"
                                 class="text-decoration-none text-danger">
-                                6. Preporuke (preporuke.html)
+                                6. Preporuke (/preporuke)
                             </a>
                         </li>
                         <li class="list-group-item">
-                            <a href="./dokumentacija.html"
+                            <a href="/pregled"
                                 class="text-decoration-none text-danger">
-                                7. Dokumentacija (dokumentacija.html)
+                                7. Pohvale, prijedlozi, upiti (/pregled)
+                            </a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="/api/zapisi"
+                                class="text-decoration-none text-danger">
+                                8. REST servis (/api/zapisi)
+                            </a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="/dokumentacija"
+                                class="text-decoration-none text-danger">
+                                9. Dokumentacija (/dokumentacija)
+                            </a>
+                        </li>
+                          <li class="list-group-item">
+                            <a href="/obrValidacija"
+                                class="text-decoration-none text-danger">
+                                10. Obrazac (/obrValidacija)
+                            </a>
+                        </li>
+                         <li class="list-group-item">
+                            <a href="/dokumentacija#navigacija"
+                                class="text-decoration-none text-danger">
+                                11. Interaktivni navigacijski izbornik (/dokumentacija#navigacija)
+                            </a>
+                        </li>
+                         <li class="list-group-item">
+                            <a href="/nutri#tablica"
+                                class="text-decoration-none text-danger">
+                                12. Tablica (/nutri#tablica)
+                            </a>
+                        </li>
+                          <li class="list-group-item">
+                            <a href="/okusi"
+                                class="text-decoration-none text-danger">
+                                13. Galerija (/okusi)
                             </a>
                         </li>
                     </ul>
@@ -122,29 +162,27 @@
                 <div class="card-body">
                     <h2 class="card-title">CSS datoteke
                         <img
-                            src="../resursi/slike/CSS3.png"
+                            src="/resursi/slike/CSS3.png"
                             alt="CSS3 validacija"
                             style="height:3vw;">
                     </h2>
 
                     <div class="card h-100 text-danger"><a
                             class="text-danger text-decoration-none"
-                            href="https://jigsaw.w3.org/css-validator/validator?uri=spider.foi.hr/OWT/2026/zadaca_01/dkovacevi24/css/dkovacevi24.css">
+                            href="https://jigsaw.w3.org/css-validator/validator?uri=http://spider.foi.hr:12309/dizajn/dkovacevi24.css">
                             dkovacevi24.css
                         </a>
                     </div>
 
                     <div class="card h-100 ">
                         <a class="text-danger text-decoration-none"
-                            href="https://jigsaw.w3.org/css-validator/validator?uri=spider.foi.hr/OWT/2026/zadaca_01/dkovacevi24/css/obrazac.css">
+                            href="https://jigsaw.w3.org/css-validator/validator?uri=http://spider.foi.hr:12309/dizajn/obrazac.css">
                             obrazac.css
                         </a>
                     </div>
 
                 </div>
             </section>
-
-            <!-- SEKCIJA: Wireframe sheme stranica -->
             <section class="card mb-4">
                 <div class="card-body">
                     <h2 class="card-title">Wireframe sheme stranica</h2>
@@ -153,13 +191,11 @@
 
                     <div
                         class="row gx-0 row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
-
-                        <!-- Jedna kartica s wireframeom -->
                         <div class="col">
                             <div class="card h-100">
-                                <a href="./index.html">
+                                <a href="/index">
                                     <img
-                                        src="../resursi/slike/naslovna.jpeg"
+                                        src="/resursi/slike/naslovna.jpeg"
                                         class="card-img-top"
                                         alt="Wireframe početne stranice">
                                 </a>
@@ -171,9 +207,9 @@
                         </div>
                         <div class="col">
                             <div class="card h-100">
-                                <a href="./onama.html">
+                                <a href="/onama">
                                     <img
-                                        src="../resursi/slike/onama.jpeg"
+                                        src="/resursi/slike/onama.jpeg"
                                         class="card-img-top"
                                         alt="Wireframe početne stranice">
                                 </a>
@@ -185,9 +221,9 @@
                         </div>
                         <div class="col">
                             <div class="card h-100">
-                                <a href="./okusi.html">
+                                <a href="/okusi">
                                     <img
-                                        src="../resursi/slike/okusi.jpeg"
+                                        src="/resursi/slike/okusi.jpeg"
                                         class="card-img-top"
                                         alt="Wireframe početne stranice">
                                 </a>
@@ -199,9 +235,9 @@
                         </div>
                         <div class="col">
                             <div class="card h-100">
-                                <a href="./nutri.html">
+                                <a href="/nutri">
                                     <img
-                                        src="../resursi/slike/nutri.jpeg"
+                                        src="/resursi/slike/nutri.jpeg"
                                         class="card-img-top"
                                         alt="Wireframe početne stranice">
                                 </a>
@@ -214,9 +250,9 @@
                         </div>
                         <div class="col">
                             <div class="card h-100">
-                                <a href="./narudzba.html">
+                                <a href="/narudzba">
                                     <img
-                                        src="../resursi/slike/narudzba.jpeg"
+                                        src="/resursi/slike/narudzba.jpeg"
                                         class="card-img-top"
                                         alt="Wireframe početne stranice">
                                 </a>
@@ -228,9 +264,9 @@
                         </div>
                         <div class="col">
                             <div class="card h-100">
-                                <a href="./preporuke.html">
+                                <a href="/preporuke">
                                     <img
-                                        src="../resursi/slike/preporuke.jpeg"
+                                        src="/resursi/slike/preporuke.jpeg"
                                         class="card-img-top"
                                         alt="Wireframe početne stranice">
                                 </a>
@@ -242,9 +278,9 @@
                         </div>
                         <div class="col">
                             <div class="card h-100">
-                                <a href="./dokumentacija.html">
+                                <a href="/dokumentacija">
                                     <img
-                                        src="../resursi/slike/dokumentacija.jpeg"
+                                        src="/resursi/slike/dokumentacija.jpeg"
                                         class="card-img-top"
                                         alt="Wireframe početne stranice">
                                 </a>
@@ -257,6 +293,227 @@
                     </div>
                 </div>
             </section>
+            <div>
+                <ul class="list-group list-group-flush text-break">
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">Vanjske
+                        datoteke
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: /</li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">Validacija
+                        obrasca
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: Pokušajte poslati podatke
+                                bez ikakvog unosa.</li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 text-danger border-bottom-0 fw-bold fs-5">Interaktivnost
+                        - navigacijski izbornik
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: U prikazu na manjem ekranu
+                                (mobitel) klikom na ikonu u gornjem lijevom kutu
+                                otvara se hamburger-meni <br> U prikazu na ekranu bilo koje veličine, naziv aktivne stranice u izborniku je podvučen.</li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 text-danger border-bottom-0 fw-bold fs-5">Interaktivnost
+                        - tablica
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: Unesite "ja" ili "JA" ili
+                                "Ja" u tražilicu (nije osjetljivo na velika i
+                                mala slova), prikazuju se rezultati (jagoda,
+                                jabuka, lješnjak). Za "jaf" nema rezultata.
+                                Klikom na ćeliju s tekstom "Masti" podatci će se
+                                sortirati uzlazno, što se može provjeriti u tom
+                                stupcu (brojevi su redom 1, 9, 9.5...). Ponovnim
+                                klikom promijenit će se smjer sortiranja (16.7,
+                                12, 9.5...). <br> <a href="/nutri"
+                                    class="text-danger">Tablica nutritivnih
+                                    vrijednosti</a></li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">Port
+                        za NodeJS poslužitelj
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: /</li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">Posluživanje
+                        HTML stranica
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: Vidljivo u URL-u za svaku
+                                stranicu</li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">Posluživanje
+                        direktorija
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: Vidljivo u izvornom kodu
+                                stranica, npr. kod uključivanja JavaScript
+                                datoteka ili slika</li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">JavaScript
+                        datoteke na poslužiteljskoj strani
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: /</li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">Nepostojeće
+                        putanje
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: Naprimjer umjesto
+                                /dokumentacija staviti /nepostoji <br> <a
+                                    href="/nepostoji"
+                                    class="text-danger">Poveznica za
+                                    testiranje</a></li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">Dinamička
+                        stranica /pregled
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: <a href="/pregled"
+                                    class="text-danger">Poveznica na stranicu
+                                    /pregled</a><br> Pretraživanje i filtriranje
+                                radi putem obrasca, za brže testiranje ovako:
+                                <p>Za pretraživanje:</p>
+                                <ul>
+                                    <li>prema ključnoj riječi: <a
+                                            href="/pregled?pojam=sladoled"
+                                            class="text-danger">/pregled?pojam=sladoled</a></li>
+                                    <li>prema kategoriji: <a
+                                            href="/pregled?kategorija=Prijedlozi"
+                                            class="text-danger">/pregled?kategorija=Prijedlozi</a></li>
+                                    <li>prema ključnoj riječi i kategoriji: <a
+                                            href="/pregled?pojam=sladoled&kategorija=Prijedlozi"
+                                            class="text-danger">/pregled?pojam=sladoled&amp;kategorija=Prijedlozi</a></li>
+                                    <li>ne postoji zapis koji zadovoljava
+                                        kriterije: <a href="/pregled?pojam=fs"
+                                            class="text-danger">/pregled?pojam=fs</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">Dinamička
+                        stranica /pregled/{id}
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: <a href="/pregled/2"
+                                    class="text-danger">Primjer stranice
+                                    /pregled/2</a><br> <a href="/pregled/788"
+                                    class="text-danger">Nepostojeći ID</a></li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">REST
+                        servis /api/zapisi
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere:
+                                <ul>
+                                    <li><a href="/api/zapisi"
+                                            class="text-danger">GET
+                                            metoda</a></li>
+                                    <li><a
+                                            href="/api/zapisi?pojam=sladoled&kategorija=Prijedlozi"
+                                            class="text-danger">GET metoda s
+                                            parametrima</a></li>
+                                    <li>POST metoda - primjer podataka za unos:
+                                        '{&quot;naziv&quot;:&quot;Tena Kovačević&quot;,&quot;opis&quot;:&quot;Jeste li razmišljali o proširenju prostora? Nekad bude prepuno pa moram uzeti sladoled za van, a baš sam mislila sjesti i uživati u ambijentu...&quot;,&quot;kategorija&quot;:&quot;Prijedlozi&quot;,&quot;datumUnosa&quot;:&quot;2026-04-19&quot;}'</li>
+                                    <li>POST metoda - primjer gdje nedostaje
+                                        obvezni atribut (opis):
+                                        '{&quot;naziv&quot;:&quot;Tena Kovačević&quot;,&quot;kategorija&quot;:&quot;Prijedlozi&quot;,&quot;datumUnosa&quot;:&quot;2026-04-19&quot;}'</li>
+                                    <li>PUT i DELETE metoda vraćaju samo
+                                        greške</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">REST
+                        servis /api/zapisi/{id}
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere:
+                                <ul>
+                                    <li><a href="/api/zapisi/2"
+                                            class="text-danger">GET metoda
+                                            /api/zapisi/2</a></li>
+                                    <li><a href="/api/zapisi/778"
+                                            class="text-danger">GET metoda za
+                                            nepostojeći id</a></li>
+                                    <li>POST metoda vraća samo grešku</li>
+                                    <li>PUT metoda primjer podataka za
+                                        ažuriranje:
+                                        '{&quot;naziv&quot;: &quot;Mia Lenić&quot;, &quot;opis&quot;: &quot;Sladoledna torta od čokolade i maline najbolja je tort koju sam ikad probala!&quot;, &quot;kategorija&quot;: &quot;Pohvale&quot;, &quot;datumUnosa&quot;: &quot;2026-05-27&quot;}'</li>
+                                    <li>PUT metoda - primjer gdje nedostaje
+                                        obvezni atribut (opis):
+                                        '{&quot;naziv&quot;:&quot;Tena Kovačević&quot;,&quot;kategorija&quot;:&quot;Prijedlozi&quot;,&quot;datumUnosa&quot;:&quot;2026-04-19&quot;}'</li>
+                                    <li>DELETE metoda: isprobati s bilo kojim
+                                        brojem, npr. 2 za uspješno i neki velik
+                                        kao 1000 za neuspješno (grešku)</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 border-bottom-0 text-danger fw-bold fs-5">Vlastiti
+                        modul
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: Korišten za stranice
+                                /pregled i /api/zapisi</li>
+                        </ul>
+                    </li>
+
+                    <li
+                        class="list-group-item border-danger border-3 text-danger fw-bold fs-5">Poruke
+                        grešaka
+                        <ul class="fw-normal text-dark fs-6">
+                            <li>Realizirano: DA</li>
+                            <li>Prijedlog provjere: Provjere pogrešaka dodane su
+                                kod provjere za /api/zapisi i
+                                /api/zapisi/id</li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
 
             <section class="card mb-4">
                 <div class="card-body">
@@ -265,7 +522,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/sendvic.jpg"
+                                href="/resursi/slike/sendvic.jpg"
                                 class="text-decoration-none text-danger">sendvic.jpg</a>
                             autorice <a
                                 href="https://unsplash.com/@picoftasty?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
@@ -280,7 +537,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/affogato.jpg"
+                                href="/resursi/slike/affogato.jpg"
                                 class="text-decoration-none text-danger">affogato.jpg</a>
                             autora <a
                                 href="https://unsplash.com/@oakandbondcoffee?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
@@ -296,7 +553,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/kup.jpg"
+                                href="/resursi/slike/kup.jpg"
                                 class="text-decoration-none text-danger">kup.jpg</a>
                             autora
                             <a
@@ -312,7 +569,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/split.jpg"
+                                href="/resursi/slike/split.jpg"
                                 class="text-decoration-none text-danger">split.jpg</a>
                             autorice <a
                                 href="https://unsplash.com/@mollysuek?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
@@ -327,7 +584,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/frape.jpg"
+                                href="/resursi/slike/frape.jpg"
                                 class="text-decoration-none text-danger">frape.jpg</a>
                             autorice <a
                                 href="https://unsplash.com/@alinaparache?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
@@ -342,7 +599,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/palacinke.jpg"
+                                href="/resursi/slike/palacinke.jpg"
                                 class="text-decoration-none text-danger">palacinke.jpg</a>
                             autorice
                             <a
@@ -357,7 +614,7 @@
                         </li>
                         <li class="list-group-item">
                             Fotografija <a
-                                href="../resursi/slike/cokolada.jpg"
+                                href="/resursi/slike/cokolada.jpg"
                                 class="text-decoration-none text-danger">cokolada.jpg</a>
                             preuzeta je sa stranice <a
                                 href="https://www.facebook.com/laurenslatest/posts/-comment-recipe-to-send-this-to-your-inbox-homemade-chocolate-ice-cream-is-so-dr/1448286143323660/"
@@ -369,7 +626,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/jagoda.jpg"
+                                href="/resursi/slike/jagoda.jpg"
                                 class="text-decoration-none text-danger">jagoda.jpg</a>
                             preuzeta je sa stranice <a
                                 href="https://en.wikipedia.org/wiki/Strawberry_ice_cream"
@@ -380,7 +637,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/jabuka.jpg"
+                                href="/resursi/slike/jabuka.jpg"
                                 class="text-decoration-none text-danger">jabuka.jpg</a>
                             preuzeta je sa stranice <a
                                 href="https://cooking.nytimes.com/recipes/1027218-easy-homemade-ice-cream"
@@ -391,7 +648,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/ljesnjak.jpg"
+                                href="/resursi/slike/ljesnjak.jpg"
                                 class="text-decoration-none text-danger">ljesnjak.jpg</a>
                             preuzeta je sa stranice <a
                                 href="https://www.istockphoto.com/photos/chocolate-ice-cream-isolated"
@@ -402,7 +659,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/malina.jpg"
+                                href="/resursi/slike/malina.jpg"
                                 class="text-decoration-none text-danger">malina.jpg</a>
                             preuzeta je sa stranice <a
                                 href="https://lakesicecream.com/ice-cream-product/classic-raspberry-ripple-ice-cream/"
@@ -413,7 +670,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/torta.jpg"
+                                href="/resursi/slike/torta.jpg"
                                 class="text-decoration-none text-danger">torta.jpg</a>
                             preuzeta je sa stranice <a
                                 href="https://www.cookingcarnival.com/neapolitan-ice-cream-cake/"
@@ -424,7 +681,7 @@
                         <li class="list-group-item">
                             Fotografija
                             <a
-                                href="../resursi/slike/ikona.png"
+                                href="/resursi/slike/ikona.png"
                                 class="text-decoration-none text-danger">ikona.jpg</a>
                             preuzeta je sa stranice <a
                                 href="https://iconscout.com/illustrations/grandfather-eating-ice-cream-corn"
@@ -439,8 +696,9 @@
         <footer>
             Dora Kovačević &copy; 2026.
             <a
-                href="http://validator.w3.org/check?uri=spider.foi.hr/OWT/2026/zadaca_01/dkovacevi24/html/dokumentacija.html">
-                <img src="../resursi/slike/HTML5.png" alt="HTML validacija">
+                href="http://validator.w3.org/check?uri=http://spider.foi.hr:12309/dokumentacija">
+                <img src="/resursi/slike/HTML5.png"
+                    alt="HTML validacija">
             </a>
         </footer>
         <script

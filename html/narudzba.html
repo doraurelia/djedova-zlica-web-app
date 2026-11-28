@@ -6,25 +6,28 @@
 		<meta name="author" content="Dora Kovačević">
 		<title>Narudžba</title>
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link rel="stylesheet" href="../css/dkovacevi24.css">
-		<link rel="stylesheet" href="../css/obrazac.css">
-		<script src="../js/klijent/dkovacevi24.js"></script>
-		<script src="../js/klijent/dkovacevi24_obrazac.js"></script>
+		<link rel="stylesheet" type="text/css" href="/dizajn/dkovacevi24.css">
+		<link rel="stylesheet" type="text/css" href="/dizajn/obrazac.css">
+		<script src="/JSklijent/dkovacevi24.js"></script>
+		<script src="/JSklijent/dkovacevi24_obrazac.js"></script>
 	</head>
 
 	<body>
 		<header>
 			<button id="hamburger">
-				<img class="ikona" src="../resursi/slike/ikona.png" alt="ikona">
+				<img class="ikona" src="/resursi/slike/ikona.png" alt="ikona">
 			</button>
 			<nav id="navigacija" class="nav">
-				<a href="./index.html">Početna stranica</a>
-				<a href="./onama.html">O nama</a>
-				<a href="./okusi.html">Okusi sladoleda</a>
-				<a href="./nutri.html">Nutritivne vrijednosti i alergeni</a>
-				<a href="./narudzba.html">Narudžba</a>
-				<a href="./preporuke.html">Preporuke</a>
-				<a href="./dokumentacija.html">Dokumentacija</a>
+				<a href="/">Početna stranica</a>
+				<a href="/onama">O nama</a>
+				<a href="/okusi">Okusi sladoleda</a>
+				<a href="/nutri">Nutritivne vrijednosti i alergeni</a>
+				<a href="/obrValidacija">Narudžba</a>
+				<a href="/preporuke">Preporuke</a>
+				<a href="/pregled">Pohvale, prijedlozi, upiti</a>
+				<a href="/api/zapisi">REST</a>
+				<a href="/dokumentacija">Dokumentacija</a>
+
 			</nav>
 		</header>
 		<main>
@@ -32,7 +35,7 @@
 
 			<form method="POST"
 				action="https://spider.foi.hr/OWT/materijali/ispis_forme.php"
-				class="obrazac" id="obrazac">
+				class="obrazac" id="obrazac" novalidate>
 
 				<fieldset class="poljeObrasca">
 					<legend class="nazivPolja">Osobni podatci</legend>
@@ -71,13 +74,12 @@
 				<div id="greska-pak-okus" class="greska"></div>
 
 				<fieldset class="poljeObrasca">
-					<legend class="nazivPolja">Okus sladoleda ili torte * </legend>
-					<legend class="nazivPolja">Odaberite:
-						<ul>
-							<li>do tri okusa za malo pakiranje sladoleda</li>
-							<li>do pet okusa za srednje i veliko pakiranje sladoleda</li>
-							<li>do tri okusa za tortu bilo koje veličine</li>
-						</ul>
+					<legend class="nazivPolja">Okus sladoleda ili torte * <br> Odaberite:
+						<br>
+							<br>do tri okusa za malo pakiranje sladoleda
+							<br>do pet okusa za srednje i veliko pakiranje sladoleda
+							<br>do tri okusa za tortu bilo koje veličine
+						<br>
 					</legend>
 					<label><input type="checkbox" name="okus" value="cokolada">
 						čokolada</label>
@@ -113,9 +115,11 @@
 					<br>
 				</fieldset>
 
-				<fieldset class="poljeObrasca"><label for="dostava"
+				<fieldset class="poljeObrasca">
+					<label for="dostava"
 						class="nazivPolja">Vrsta dostave *
 					</label>
+					<div id="greska-dostava" class="greska"></div>
 					<select id="dostava" name="dostava">
 						<option value="nije odabrano">-- Odaberite --</option>
 						<option value="osobno">Osobno preuzimanje</option>
@@ -151,8 +155,8 @@
 		<footer>
 			Dora Kovačević &copy; 2026.
 			<a
-				href="http://validator.w3.org/check?uri=spider.foi.hr/OWT/2026/zadaca_01/dkovacevi24/html/narudzba.html">
-				<img src="../resursi/slike/HTML5.png" alt="HTML validacija">
+				href="http://validator.w3.org/check?uri=http://spider.foi.hr:12309/obrValidacija">
+				<img src="/resursi/slike/HTML5.png" alt="HTML validacija">
 			</a>
 		</footer>
 	</body>
